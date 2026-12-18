@@ -6,6 +6,7 @@ What's Inside
 SQL queries and scripts (.sql files)
 Notes and documentation on SQL concepts
 Practice exercises and examples
+
 Topics
 Basic queries: SELECT, WHERE, ORDER BY, LIMIT
 Joins: INNER, LEFT, RIGHT, FULL
